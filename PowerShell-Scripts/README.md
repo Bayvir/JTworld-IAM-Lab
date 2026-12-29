@@ -40,3 +40,12 @@ Displays the users and groups assigned permissions on the Finance share.
 - Verified Group Policy settings.
 - Inspected SMB shares and share permissions.
 - Practised basic Windows Server administration and troubleshooting.
+## 6. Audit Active Directory User Accounts
+
+```powershell
+Get-ADUser -Filter * -Properties Enabled | Select Name,SamAccountName,Enabled
+```
+
+Lists domain user accounts and displays their names, login usernames, and account status.
+
+**Purpose:** Supports routine IAM account reviews by helping administrators identify active and disabled accounts.
