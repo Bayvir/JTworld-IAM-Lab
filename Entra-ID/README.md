@@ -27,3 +27,14 @@ Organisation: JTworld
 
 ## Learning Outcome
 Practised essential cloud IAM administration tasks, including user lifecycle management and access control.
+## Microsoft Entra ID – Cloud IAM
+
+Completed practical cloud IAM exercises, including:
+
+- Cloud user creation and configuration.
+- Security group creation and membership management.
+- Department transfers and access adjustments.
+- Employee offboarding and account disabling.
+- Verification of account status and group membership.
+
+See the `Entra-ID` folder for project documentation.
